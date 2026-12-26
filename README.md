@@ -6,7 +6,7 @@
 - 🌱 새로운 기술을 습득하고 핵심 원리를 깊이 있게 탐구하는 과정을 즐깁니다.
 - 🚀 **Java / Spring Framework** 기반의 백엔드 API 설계 및 최적화에 관심이 많습니다.
 - 🧩 꾸준한 알고리즘 문제 해결을 통해 문제 분석 및 코드 효율성을 향상시키고 있습니다.
-- 📜 **Certifications:** 정보처리기사, 빅데이터분석기사, SQLD, ADsP
+- 📜 **Certifications:** AWS SAA-C03, 정보처리기사, 빅데이터분석기사, SQLD, ADsP
 
 ---
 
